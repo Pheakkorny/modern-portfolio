@@ -1,0 +1,45 @@
+.scroll-reveal {
+  opacity: 0;
+  transition-property: opacity, transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Fade direction */
+.scroll-reveal-fade {
+  transform: scale(0.95);
+}
+
+/* Up direction */
+.scroll-reveal-up {
+  transform: translateY(50px);
+}
+
+/* Down direction */
+.scroll-reveal-down {
+  transform: translateY(-50px);
+}
+
+/* Left direction */
+.scroll-reveal-left {
+  transform: translateX(50px);
+}
+
+/* Right direction */
+.scroll-reveal-right {
+  transform: translateX(-50px);
+}
+
+/* Visible state */
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+
+/* Disable animations for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
